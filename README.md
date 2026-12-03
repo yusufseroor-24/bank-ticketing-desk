@@ -1,7 +1,8 @@
 **BankDesk Project**
 -
-**Project Title:**
 **BankDesk** - Ticket & Case Management for Banking Operations
+
+<img width="1434" height="806" alt="bankdesk" src="https://github.com/user-attachments/assets/d925a55b-e11b-4224-9ad8-bf3c36f3f6a6" />
 
 **Project Description:**
 BankDesk is a Spring Boot microservices platform that allows different users in a bank to perform different functionalities. Customers of the bank are able to raise tickets and allow the internal staff (agents) to triage, claim, and resolve those tickets. It is built as a multipurpose ticket case management platform, solving problems internally such as AML and fraud as two categories for internal employees.
